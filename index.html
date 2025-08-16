@@ -1,0 +1,656 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luhmyn - Health Answers in Seconds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600&family=Outfit:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+    background-color: var(--color-primary-dark);
+    color: var(--color-white);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img {
+    width: 84px;
+    height: 44px;
+}
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.main-nav a {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+}
+@media (max-width: 1024px) {
+    .main-nav {
+        display: none; /* Simple hide for mobile, would need a burger menu for full functionality */
+    }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+    background-image: url('images/a914f1dd5188e149fbb9237e9eda3c21916fc972.png');
+    background-size: cover;
+    background-position: center;
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    min-height: 900px;
+    padding: 80px 0;
+}
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 560px;
+}
+.hero-title {
+    font-size: 72px;
+    line-height: 1.2;
+    letter-spacing: -0.72px;
+}
+.hero-subtitle {
+    font-size: 18px;
+    line-height: 1.5;
+}
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 600px;
+    }
+    .hero-title {
+        font-size: 48px;
+    }
+    .hero-subtitle {
+        font-size: 16px;
+    }
+}
+
+/* CSS for section section:features1 */
+.features1-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    text-align: center;
+}
+.features1-title {
+    font-size: 44px;
+    line-height: 1.2;
+    letter-spacing: -0.44px;
+    max-width: 768px;
+}
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+.feature-icon {
+    width: 48px;
+    height: 48px;
+}
+.feature-item h3 {
+    font-size: 28px;
+    line-height: 1.4;
+    letter-spacing: -0.28px;
+}
+.feature-item p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* CSS for section section:tech-intro */
+.tech-intro-content {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.tech-intro-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+.tech-intro-header h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    color: var(--color-dark-text);
+}
+.tech-intro-header p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--color-dark-text);
+}
+.tech-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.tech-card img {
+    border-radius: 32px;
+    width: 100%;
+    aspect-ratio: 296 / 160;
+    object-fit: cover;
+}
+.tech-card h3 {
+    font-size: 28px;
+    line-height: 1.4;
+    letter-spacing: -0.28px;
+    margin-top: 8px;
+}
+.tech-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+@media (min-width: 768px) {
+    .tech-intro-header {
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        align-items: flex-start;
+    }
+}
+
+/* CSS for section section:empowering */
+.empowering-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+}
+.empowering-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 8px;
+}
+.empowering-text h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+}
+.empowering-text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.empowering-image img {
+    border-radius: 40px;
+    width: 100%;
+}
+
+/* CSS for section section:insights */
+.insights-content {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.insights-title {
+    font-size: 44px;
+    line-height: 1.2;
+    letter-spacing: -0.44px;
+    max-width: 768px;
+}
+.insight-card {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.insight-card img {
+    border-radius: 32px;
+    width: 100%;
+    aspect-ratio: 395 / 240;
+    object-fit: cover;
+}
+.insight-card h3 {
+    font-size: 28px;
+    line-height: 1.4;
+    letter-spacing: -0.28px;
+}
+.insight-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* CSS for section section:time-is-now */
+.time-is-now-image img {
+    border-radius: 40px;
+    width: 100%;
+}
+.time-is-now-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+}
+.time-is-now-text h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    color: var(--color-dark-text);
+}
+.time-is-now-text p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--color-dark-text);
+}
+@media (max-width: 768px) {
+    .grid-2-col {
+        flex-direction: column-reverse;
+    }
+    .time-is-now-image {
+        order: 2;
+    }
+    .time-is-now-text {
+        order: 1;
+    }
+}
+
+/* CSS for section section:cta */
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    justify-content: center;
+    align-items: flex-start;
+}
+.cta-text h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+}
+.cta-text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.btn-primary {
+    background-color: var(--color-button);
+    color: var(--color-white);
+    padding: 6px 12px;
+    border-radius: 100px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    display: inline-block;
+    border: 1px solid var(--color-button);
+    transition: background-color 0.3s, color 0.3s;
+}
+.btn-primary:hover {
+    background-color: var(--color-white);
+    color: var(--color-button);
+}
+.cta-image img {
+    border-radius: 40px;
+    width: 100%;
+}
+
+/* CSS for section section:contact */
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.contact-header {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.contact-header h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    letter-spacing: -0.52px;
+    color: var(--color-dark-text);
+}
+.contact-header p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--color-dark-text);
+}
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+}
+.contact-icon {
+    width: 48px;
+    height: 48px;
+}
+.contact-card h3 {
+    font-size: 36px;
+    line-height: 1.3;
+    letter-spacing: -0.36px;
+    margin-top: 8px;
+}
+.contact-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+.contact-link {
+    font-size: 16px;
+    line-height: 1.5;
+    text-decoration: underline;
+}
+
+/* CSS for section section:footer */
+.site-footer {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    padding: 80px 0;
+}
+.site-footer .container {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+.footer-logo img {
+    width: 84px;
+    height: 44px;
+}
+.footer-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+}
+.footer-nav a {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+.social-links img {
+    width: 24px;
+    height: 24px;
+}
+.footer-divider {
+    border: 0;
+    border-top: 2px solid var(--color-white);
+    margin: 0;
+    width: 100%;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.legal-links ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+@media (max-width: 1200px) {
+    .footer-top {
+        flex-direction: column;
+    }
+}
+@media (max-width: 768px) {
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    .legal-links ul {
+        flex-direction: column;
+    }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+    <div class="container header-container">
+        <a href="#" class="logo">
+            <img src="images/915aa678990887ba1348e1491bbb3fc58943828e.png" alt="Company Logo">
+        </a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#tech-intro">Solutions</a></li>
+                <li><a href="#tech-intro">Use Cases</a></li>
+                <li><a href="#empowering">Technology</a></li>
+                <li><a href="#features1">Features</a></li>
+                <li><a href="#time-is-now">Why Now</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<section id="hero" class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Health Answers in Seconds.<br><br>Anywhere on Earth.</h1>
+            <p class="hero-subtitle">One portable device. Instant results. Life-saving clarity where it matters most.</p>
+        </div>
+    </div>
+</section>
+<section id="features1" class="section" style="background-color: var(--color-primary-medium); color: var(--color-white);">
+    <div class="container">
+        <div class="features1-content">
+            <h2 class="features1-title">Diagnostics Without Borders</h2>
+            <div class="grid-3-col features1-grid">
+                <div class="feature-item">
+                    <img src="images/9211_62599.svg" alt="Smart & Lightning Fast icon" class="feature-icon">
+                    <h3>Smart & Lightning Fast</h3>
+                    <p>Results in minutes, not weeks. Because waiting costs lives.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/9211_62603.svg" alt="Built to Survive icon" class="feature-icon">
+                    <h3>Built to Survive</h3>
+                    <p>Pocket-sized. Rugged. Ready for deserts, clinics, or living rooms, no excuses.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/9211_62607.svg" alt="Global by Design icon" class="feature-icon">
+                    <h3>Global by Design</h3>
+                    <p>From mega-cities to conflict zones, it works with or without Wi-Fi. No borders. No barriers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="tech-intro" class="section" style="background-color: var(--color-light-bg);">
+    <div class="container">
+        <div class="tech-intro-content">
+            <div class="tech-intro-header">
+                <h2>Transforming Diagnostics for Everyone, Everywhere</h2>
+                <p>Our tech doesn’t whisper, it shouts answers in seconds. Miniaturized, multi-sensor arrays turn breath, saliva, or blood into instant insights. No labs. No waiting. Just life-saving clarity when it counts.</p>
+            </div>
+            <div class="grid-4-col tech-intro-grid">
+                <div class="tech-card">
+                    <img src="images/7bfb8053586e646ee67303896c4f6b1dfd8eeb87.png" alt="Field-Ready Tech">
+                    <h3>Field-Ready Tech</h3>
+                    <p>Rugged. Dustproof. Weatherproof. Field-proof</p>
+                </div>
+                <div class="tech-card">
+                    <img src="images/967a1052056b39d07ae192526d0506e0d54d7a94.png" alt="Fast Results, Zero Delay">
+                    <h3>Fast Results, Zero Delay</h3>
+                    <p>Diagnosis before the patient even blinks.</p>
+                </div>
+                <div class="tech-card">
+                    <img src="images/a09748e8e12769ee058a55197923d5c95304c74a.png" alt="Community-Based Use">
+                    <h3>Community-Based Use</h3>
+                    <p>From crowded city hospitals to the last mile village clinic, one device fits all.</p>
+                </div>
+                <div class="tech-card">
+                    <img src="images/50d932337041c5a2b9060377cb3b99fb08ffcdf1.png" alt="For All Environments">
+                    <h3>For All Environments</h3>
+                    <p>Dustproof. Heatproof. Disaster-proof. Built for chaos, not comfort.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="empowering" class="section" style="background-color: var(--color-primary-dark); color: var(--color-white);">
+    <div class="container">
+        <div class="grid-2-col">
+            <div class="empowering-text">
+                <img src="images/9211_63350.svg" alt="Empowering Health Icon" class="empowering-icon">
+                <h2>Empowering Health Through Instant Clarity</h2>
+                <p>No guesswork. No waiting.<br><br>With a single non-invasive sample, Luhmyn delivers lab-grade insights in seconds, anytime, anywhere.</p>
+            </div>
+            <div class="empowering-image">
+                <img src="images/7029c3ffd80db5dee00183428e05fef80ff27723.png" alt="A couple using the diagnostic device">
+            </div>
+        </div>
+    </div>
+</section>
+<section id="insights" class="section" style="background-color: var(--color-accent); color: var(--color-white);">
+    <div class="container">
+        <div class="insights-content">
+            <h2 class="insights-title">Real-Time Health Insights. Zero Delay. Anywhere.</h2>
+            <div class="grid-3-col insights-grid">
+                <div class="insight-card">
+                    <img src="images/aa2edf89051279fbe083b2edba29c35dbdb759ea.png" alt="Multi-Sample Power">
+                    <h3>Multi-Sample Power</h3>
+                    <p>Breath. Saliva. Blood. One device, one system, instant answers.</p>
+                </div>
+                <div class="insight-card">
+                    <img src="images/f1b23cee092841f1e09373c5e2caca58f7c755fc.png" alt="Wireless by Nature">
+                    <h3>Wireless by Nature</h3>
+                    <p>Results beam straight to your phone or tablet, no wires, no waiting.</p>
+                </div>
+                <div class="insight-card">
+                    <img src="images/a34cfe09c950daee3fffff02ee73e2d2c9ae4687.png" alt="Adaptable Intelligence">
+                    <h3>Adaptable Intelligence</h3>
+                    <p>AI-tuned modules evolve with emerging diseases and shifting biomarkers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="time-is-now" class="section" style="background-color: var(--color-light-bg);">
+    <div class="container">
+        <div class="grid-2-col">
+            <div class="time-is-now-image">
+                <img src="images/b6f66222635dabf419abd0af9f00bf39feb7c407.png" alt="Luhmyn diagnostic device">
+            </div>
+            <div class="time-is-now-text">
+                <h2>The Time Is Now</h2>
+                <p>Billions are locked out of timely care.<br><br>Every minute lost costs lives.<br><br>Luhmyn closes the gap with one device, one sample, and answers in seconds, not weeks.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="cta" class="section" style="background-color: var(--color-primary-dark); color: var(--color-white);">
+    <div class="container">
+        <div class="grid-2-col">
+            <div class="cta-text">
+                <h2>Join the Movement. Transform Health.</h2>
+                <p>From diagnostics to dignity, we’re not just making devices, we’re building a future where no one is left behind.<br><br>Be part of it.</p>
+                <a href="#contact" class="btn-primary">Contact Us</a>
+            </div>
+            <div class="cta-image">
+                <img src="images/5bed4e2941ef1cfe908711ae62d251c870f322a5.png" alt="Abstract world map visualization">
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="section" style="background-color: var(--color-white);">
+    <div class="container">
+        <div class="contact-content">
+            <div class="contact-header">
+                <h2>Get in Touch</h2>
+                <p>We’d love to hear from you!</p>
+            </div>
+            <div class="grid-3-col contact-grid">
+                <div class="contact-card">
+                    <img src="images/9211_63452.svg" alt="Email icon" class="contact-icon">
+                    <h3>Email</h3>
+                    <p>Reach out to us for inquiries or support.</p>
+                    <a href="mailto:founder@luhmyn.com" class="contact-link">founder@luhmyn.com</a>
+                </div>
+                <div class="contact-card">
+                    <img src="images/9211_63460.svg" alt="Phone icon" class="contact-icon">
+                    <h3>Let’s Talk</h3>
+                    <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+                </div>
+                <div class="contact-card">
+                    <img src="images/9211_63468.svg" alt="Location icon" class="contact-icon">
+                    <h3>Where We Build</h3>
+                    <p>Based in California. Building globally.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer id="footer" class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <a href="#" class="footer-logo">
+                <img src="images/915aa678990887ba1348e1491bbb3fc58943828e.png" alt="Company Logo">
+            </a>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#tech-intro">Solutions</a></li>
+                    <li><a href="#tech-intro">Use Cases</a></li>
+                    <li><a href="#empowering">Technology</a></li>
+                    <li><a href="#features1">Features</a></li>
+                    <li><a href="#time-is-now">Why Now</a></li>
+                    <li><a href="#cta">Get Involved</a></li>
+                </ul>
+            </nav>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/company/luhmyn" target="_blank" rel="noopener noreferrer">
+  <img src="images/9211_63194.svg" alt="LinkedIn">
+</a>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-bottom">
+            <p>© 2025 Luhmyn. All rights reserved.</p>
+            <nav class="legal-links">
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookies Settings</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
